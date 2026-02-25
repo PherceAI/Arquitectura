@@ -1,0 +1,5 @@
+{
+  "name": "DakotaArquitectura",
+  "description": "Professional architectural visualization tool powered by Gemini models for rendering, editing, and video generation.",
+  "requestFramePermissions": []
+}
